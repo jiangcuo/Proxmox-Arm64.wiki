@@ -1,5 +1,5 @@
 # Getting Started
 
-- [Installation]
+- Installation
   - [Install from repo ](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Install-Proxmox-VE-on-Debian-bullseye)
   - [Install from CD-ROM ](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Install-from-CD-ROM)
