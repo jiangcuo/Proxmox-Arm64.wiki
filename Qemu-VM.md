@@ -11,7 +11,7 @@
 
 - SCSI controller
 
-  On support `VirtIO SCSI`、`VirtIO SCSI single`、`virtio-blk` controller. no ide and sata disk support.
+  Only support `VirtIO SCSI`、`VirtIO SCSI single`、`virtio-blk` controller. no ide and sata disk support.
 
   We recommend configured `virtio-scsi-pci (VirtIO SCSI)`.`VirtIO SCSI single` or `virtio-blk` will take up a lot of pci slots and not perfect in this project
 
