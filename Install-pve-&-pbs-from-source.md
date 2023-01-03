@@ -8,9 +8,11 @@ install proxmox-ve arm on you arm  machine(pimox is ok). or use docker `https://
 
 ### Dev Repo
 
+https://github.com/jiangcuo/Proxmox-Arm64/wiki/Rust-package-devel-repo
+
 ```
-echo "deb https://foxi.buduanwang.vip/pan/foxi/Virtualization/proxmox/foxi/ pvearmdev main">/etc/apt/sources.list.d/foxi-devel.list
-curl -L  https://foxi.buduanwang.vip/pan/foxi/Virtualization/proxmox/foxi/gpg.key |apt-key add 
+echo "deb https://mirrors.apqa.cn/proxmox/ pvearmdev main">/etc/apt/sources.list.d/foxi-devel.list
+curl -L https://mirrors.apqa.cn/proxmox/gpg.key |apt-key add 
 ```
 ### Some pkgs
 ```
