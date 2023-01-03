@@ -3,5 +3,6 @@ Welcome to the Proxmox-Arm64 wiki!
 - Installation
   - [Install from repo ](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Install-Proxmox-VE-on-Debian-bullseye)
   - [Install from CD-ROM ](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Install-from-CD-ROM)
+  - [Install from source](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Install-pve-&-pbs-from-source)
 - Running VM
   - [Qemu VM](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Qemu-VM)
