@@ -39,13 +39,13 @@ hostname --ip-address
 ### Add the Proxmox VE repository:
 
 ```
-echo "deb https://foxi.buduanwang.vip/pan/foxi/Virtualization/proxmox/foxi/ bullseye main">/etc/apt/sources.list.d/foxi.list
+echo "deb https://mirrors.apqa.cn/proxmox/ pvearm  main">/etc/apt/sources.list.d/foxi.list
 ```
 
 Add the Proxmox VE repository key:
 
 ```
-curl -L  https://foxi.buduanwang.vip/pan/foxi/Virtualization/proxmox/foxi/gpg.key |apt-key add 
+curl -L  https://mirrors.apqa.cn/proxmox/gpg.key |apt-key add 
 ```
 
 Update your repository and system by running:
