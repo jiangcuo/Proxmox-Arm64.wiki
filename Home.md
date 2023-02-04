@@ -8,3 +8,4 @@ Welcome to the Proxmox-Arm64 wiki!
 - Running VM
   - [Qemu VM](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Qemu-VM)
   - [Linux Container](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Linux-Container)
+- [Kernel Support](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Kernel-Support)
