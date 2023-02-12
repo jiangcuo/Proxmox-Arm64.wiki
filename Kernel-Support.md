@@ -2,6 +2,8 @@
 
 You can compile your kernel.
 
+## pve-edge-kernel 
+
 Here is a great project:
 https://github.com/fabianishere/pve-edge-kernel 
 
@@ -19,6 +21,20 @@ KERNEL_INSTALL_FILE	= vmlinuz
 EOF
 ```
 Now,you can compile kernel by following the Readme.
+
+## pve-arm64-kernel
+
+I have forked pve-edge-kernel and create a new project.
+
+https://github.com/jiangcuo/pve-arm64-kernel
+
+This project using linux kernel and deleted some patchs.Also keep in sync with proxmox-zfs version.
+
+You have to generate your kernel config first and write it to debian/config/config.pve
+
+## Kernel Repo
+
+https://github.com/jiangcuo/Proxmox-Arm64/wiki/arm64-repo
 
 ## ISO User
 Default kernel version is 5.10 in iso, you can replace it with your kernel debs.
