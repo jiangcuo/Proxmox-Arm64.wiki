@@ -47,7 +47,10 @@ Add the Proxmox VE repository key:
 ```
 curl -L  https://mirrors.apqa.cn/proxmox/gpg.key |apt-key add 
 ```
-
+or
+```
+apt-key adv --keyserver keys.openpgp.org --recv-keys B859507D6B1F46D3
+```
 Update your repository and system by running:
 ```
 apt update && apt full-upgrade
