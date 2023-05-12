@@ -1,6 +1,6 @@
 gpg key
 ```
-curl -L https://mirrors.apqa.cn/proxmox/gpg.key |apt-key add 
+curl -L https://mirrors.apqa.cn/d/proxmox/gpg.key |apt-key add 
 ```
 
 pve arm64 repo, contains ceph.
