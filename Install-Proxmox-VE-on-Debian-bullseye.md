@@ -45,7 +45,7 @@ echo "deb https://mirrors.apqa.cn/proxmox/ pvearm  main">/etc/apt/sources.list.d
 Add the Proxmox VE repository key:
 
 ```
-curl -L  https://mirrors.apqa.cn/proxmox/gpg.key |apt-key add 
+curl -L  https://mirrors.apqa.cn/d/proxmox/gpg.key |apt-key add 
 ```
 or
 ```
