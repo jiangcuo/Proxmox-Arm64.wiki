@@ -1,8 +1,7 @@
 gpg key
 ```
-curl -L https://mirrors.apqa.cn/d/proxmox/gpg.key |apt-key add 
+curl https://mirrors.apqa.cn/d/proxmox/pveport.gpg -o /etc/apt/trusted.gpg.d/pveport.gpg 
 ```
-
 pve arm64 repo, contains ceph.
 ```
 deb https://mirrors.apqa.cn/proxmox/ pvearm main
@@ -19,6 +18,9 @@ arm64 kernel repo.
 ```
 deb https://mirrors.apqa.cn/proxmox/ pvearmkernel main
 ```
-
+pve arm64 test repo.
+```
+deb https://mirrors.apqa.cn/proxmox/ pvetest main
+```
 
 The repo is hosted on oracle , using [`alist`](https://github.com/alist-org/alist) for web gui. If we using apt (user-agent is APT),then nginx will proxy  the request and provide the debs direct link.
