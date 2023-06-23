@@ -45,11 +45,7 @@ echo "deb https://mirrors.apqa.cn/proxmox/ pvearm  main">/etc/apt/sources.list.d
 Add the Proxmox VE repository key:
 
 ```
-curl -L  https://mirrors.apqa.cn/d/proxmox/gpg.key |apt-key add 
-```
-or
-```
-apt-key adv --keyserver keys.openpgp.org --recv-keys B859507D6B1F46D3
+curl https://mirrors.apqa.cn/d/proxmox/pveport.gpg -o /etc/apt/trusted.gpg.d/pveport.gpg 
 ```
 Update your repository and system by running:
 ```
