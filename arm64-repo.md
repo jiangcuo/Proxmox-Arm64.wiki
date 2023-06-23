@@ -2,7 +2,11 @@ gpg key
 ```
 curl https://mirrors.apqa.cn/d/proxmox/pveport.gpg -o /etc/apt/trusted.gpg.d/pveport.gpg 
 ```
-pve arm64 repo, contains ceph.
+pve8  arm64 repo, contains ceph.
+```
+deb https://mirrors.apqa.cn/proxmox/ pvearm8 main
+```
+pve7  arm64 repo, contains ceph.
 ```
 deb https://mirrors.apqa.cn/proxmox/ pvearm main
 ```
