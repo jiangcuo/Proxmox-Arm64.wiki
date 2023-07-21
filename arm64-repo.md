@@ -1,3 +1,14 @@
+
+*** 
+# new repo published!
+
+visit :
+
+https://github.com/jiangcuo/Proxmox-Port/blob/main/help/repo.md
+***
+
+# this is old repo,update stopped!
+
 gpg key
 ```
 curl https://mirrors.apqa.cn/d/proxmox/pveport.gpg -o /etc/apt/trusted.gpg.d/pveport.gpg 
