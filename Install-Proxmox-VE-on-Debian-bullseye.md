@@ -39,13 +39,13 @@ hostname --ip-address
 ### Add the Proxmox VE repository:
 
 ```
-echo "deb https://mirrors.apqa.cn/proxmox/ pvearm  main">/etc/apt/sources.list.d/foxi.list
+echo "deb https://global.mirrors.apqa.cn/proxmox/debian/pve bullseye port">/etc/apt/sources.list.d/pveport.list
 ```
 
 Add the Proxmox VE repository key:
 
 ```
-curl https://mirrors.apqa.cn/d/proxmox/pveport.gpg -o /etc/apt/trusted.gpg.d/pveport.gpg 
+curl https://global.mirrors.apqa.cn/proxmox/debian/pveport.gpg -o /etc/apt/trusted.gpg.d/pveport.gpg 
 ```
 Update your repository and system by running:
 ```
