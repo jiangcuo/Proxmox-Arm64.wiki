@@ -28,30 +28,31 @@ https://foxi.buduanwang.vip/virtualization/pve/1902.html/
 
 ### 软件源
 
+
 首先要添加gpg-key
 
 ```
-curl -L https://foxi.buduanwang.vip/pan/proxmox/gpg.key |apt-key add 
+curl https://mirrors.apqa.cn/proxmox/debian/pveport.gpg -o /etc/apt/trusted.gpg.d/pveport.gpg  
 ```
 
 这是pvearm的软件源，其中包括了ceph
 ```
-deb https://foxi.buduanwang.vip/pan/proxmox/ pvearm main
+deb https://mirrors.apqa.cn/proxmox/debian/pve bullseye port
 ```
 
 这是pvearm的开发源，只有rust包
 ```
-deb https://foxi.buduanwang.vip/pan/proxmox/ pvearmdev main
+deb https://mirrors.apqa.cn/proxmox/debian/devel bullseye port
 ```
 
 这是pbs的源。
 ```
-debhttps://foxi.buduanwang.vip/pan/proxmox/ pbsarm main
+deb https://mirrors.apqa.cn/proxmox/debian/pbs bullseye port
 ```
 
 这是pve内核源
 ```
-deb https://foxi.buduanwang.vip/pan/proxmox/ pvearmkernel main
+deb https://mirrors.apqa.cn/proxmox/debian/kernel sid port
 ```
 
 下面国内镜像源，位于世纪互联onedrive
