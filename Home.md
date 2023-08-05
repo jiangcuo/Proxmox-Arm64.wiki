@@ -11,3 +11,6 @@ Welcome to the Proxmox-Arm64 wiki!
 - [Kernel Support](https://github.com/jiangcuo/Proxmox-Arm64/wiki/Kernel-Support)
 
 - [中文 WIKI](https://github.com/jiangcuo/Proxmox-Arm64/wiki/中文WIKI)
+
+- Note
+  - [RK3588 vm can't boot](https://github.com/jiangcuo/Proxmox-Arm64/wiki/RK3588-NOTE)
