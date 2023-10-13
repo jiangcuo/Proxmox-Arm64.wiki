@@ -1,19 +1,22 @@
 # Install pve & pbs from source
 
-https://git.proxmox.com/?p=pve-common.git;a=blob_plain;f=README.dev;hb=refs/heads/master
+Proxmox Note：https://git.proxmox.com/?p=pve-common.git;a=blob_plain;f=README.dev;hb=refs/heads/master
 
 ### Build Environment
 
-install proxmox-ve arm on you arm  machine(pimox is ok). or use docker `https://github.com/jiangcuo/pvemaker`
+install proxmox-ve arm on you arm  machine(pimox is ok tool). or use docker `https://github.com/jiangcuo/pvemaker`
+***
 
 ### Dev Repo
 
 https://github.com/jiangcuo/Proxmox-Arm64/wiki/Rust-package-devel-repo
 
 ```
-echo "deb https://mirrors.apqa.cn/proxmox/ pvearmdev main">/etc/apt/sources.list.d/foxi-devel.list
-curl -L https://mirrors.apqa.cn/proxmox/gpg.key |apt-key add 
+echo "deb https://proxmox/debian/devel/ bullseye port">/etc/apt/sources.list.d/foxi-devel.list
+curl -L https://mirrors.apqa.cn/proxmox/debian/pveport.gpg |apt-key add 
 ```
+***
+
 ### Some pkgs
 ```
 apt-get install devscripts build-essential autotools-dev autogen dh-autoreconf dkms doxygen check pkg-config \
@@ -51,6 +54,29 @@ cd pve-common
 yes|mk-build-deps --install --remove 
 make deb
 ```
+
+
+### Use Patch
+```
+#clone proxmox pkg
+git clone https://git.proxmox.com/git/qemu-server
+#clone Proxmox-Arm64
+git clone https://github.com/jiangcuo/Proxmox-Arm64
+
+cd qemu-server
+#apply patch
+for i in `ls ../Proxmox-Arm64/Patch/qemu-server/`;do
+patch -p1 <../Proxmox-Arm64/Patch/qemu-server/$i;
+done
+
+#install pkg depends
+yes|mk-build-deps --install --remove 
+#build
+make deb
+```
+
+
+
 ### Building rust pkg
 
 Install cargo
