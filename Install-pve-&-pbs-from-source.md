@@ -80,33 +80,12 @@ make deb
 ### Building rust pkg
 
 Install cargo
-
-```
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs >>rustinit.sh 
-RUSTUP_INIT_SKIP_PATH_CHECK=yes sh rustinit.sh --default-toolchain  nightly  --profile complete -y  
-
-export PATH="$HOME/.cargo/bin:$PATH"
-rm /usr/bin/cargo* /usr/bin/rust*
-ln -s ~/.cargo/bin/* /usr/bin/
-```
 Install dh-cargo
-
-```
-wget http://download.proxmox.com/debian/devel/dists/bullseye/main/binary-amd64/dh-cargo_28~bpo11%2Bpve1_all.deb
-dpkg -i dh-cargo_28~bpo11+pve1_all.deb  
-```
-
 Install debcargo
 
 ```
-cd  /usr/local 
-git clone https://salsa.debian.org/rust-team/debcargo.git 
-cd debcargo 
-cargo build --release  
-rm /usr/bin/debcargo 
-ln -s /usr/local/debcargo/target/release/debcargo /usr/bin/
+apt install cargo dh-cargo debcargo -y
 ```
-
 
 build rustpkg
 
@@ -116,3 +95,7 @@ cd proxmox-acme-rs
 yes|mk-build-deps --install --remove 
 make deb
 ```
+
+#### debian rust crates
+
+https://git.proxmox.com/git/debcargo-conf.git
