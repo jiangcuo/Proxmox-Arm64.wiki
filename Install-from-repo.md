@@ -1,0 +1,2 @@
+  - [Install-Proxmox-VE-on-Debian-bullseye](https://github.com/jiangcuo/Proxmox-Port/wiki/Install-Proxmox-VE-on-Debian-bullseye)
+  - [Install-Proxmox-VE-on-Debian-bookworm](https://github.com/jiangcuo/Proxmox-Port/wiki/Install-Proxmox-VE-on-Debian-bookworm)
